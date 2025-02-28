@@ -1,3 +1,3 @@
-<div style="text-align:center">
-  ![ProveeAgro](https://github.com/user-attachments/assets/b597b164-e12f-4e64-bfbd-81e2a1274132)
+<div style="text-align: center";>
+  <img src="https://github.com/user-attachments/assets/4285994f-ed00-4e13-b565-81975a38386e" alt="ProveeAgro" />
 </div>
