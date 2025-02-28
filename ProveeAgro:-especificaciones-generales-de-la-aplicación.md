@@ -289,7 +289,7 @@ proveedores.
 <td style="text-align: center;">Permite el registro de granjas y
 gestiona los proveedores que mejor se acomoden a las necesidades de sus
 insumos.</td>
-<td style="text-align: center;"><img src="media/image1.png"
+<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/a49373ad-73f0-41d5-9a9b-040f4ff85bd7"
 style="width:1.19093in;height:1.13884in" /></td>
 </tr>
 <tr>
@@ -303,7 +303,7 @@ style="width:1.19093in;height:1.13884in" /></td>
 <td style="text-align: center;">Proporciona a los agricultores
 herramientas para monitorear el crecimiento de cultivos, gestionar el
 riego y programar labores agrícolas.</td>
-<td style="text-align: center;"><img src="media/image2.png"
+<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/a210f993-7c93-4b12-8d6b-7b4e53eca961"
 style="width:0.90675in;height:0.90675in" /></td>
 </tr>
 <tr>
@@ -316,7 +316,7 @@ style="width:0.90675in;height:0.90675in" /></td>
 <td style="text-align: center;">Ayuda a los agricultores a planificar,
 supervisar y analizar todas las actividades agrícolas, desde la siembra
 hasta la cosecha.</td>
-<td style="text-align: center;"><img src="media/image3.png"
+<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/d7723cfa-e369-431e-a121-29509b316f32"
 style="width:0.91387in;height:0.31669in" /></td>
 </tr>
 <tr>
