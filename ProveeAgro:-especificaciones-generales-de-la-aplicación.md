@@ -1,22 +1,11 @@
-**PROVEEAGRO**
+# PROVEEAGRO
 
-**SEBASTIÁN PALACIO GARCÍA**
+## Integrantes
+- **Sebastián Palacio García**
+- **Juan Pablo Ángel Castañeda**
+- **Juan Pablo Méndez Valencia**
 
-**JUAN PABLO ÁNGEL CASTAÑEDA**
-
-**JUAN PABLO MÉNDEZ VALENCIA**
-
-**POLITÉCNICO COLOMBIANO JAIME ISAZA CADAVID**
-
-**TÉCNICA PROFESIONAL EN PROGRAMACION EN SISTEMAS DE**
-
-**INFORMACIÓN**
-
-**MEDELLIN**
-
-**2024-1**
-
-**Identificación del problema interés o necesidad (PIN)**
+## Identificación del problema interés o necesidad (PIN)
 
 La empresa colombiana Solla se especializa en la producción y desarrollo
 de alimentos balanceados de alta calidad para animales. Con una
