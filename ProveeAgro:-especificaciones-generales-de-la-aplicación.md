@@ -9,7 +9,7 @@
 - **Juan Pablo Ángel Castañeda**
 - **Juan Pablo Méndez Valencia**
 
-## Identificación del problema interés o necesidad (PIN)
+## Identificación del Problema, Interés o Necesidad (PIN)
 
 La empresa colombiana Solla se especializa en la producción y desarrollo de alimentos balanceados de alta calidad para animales. Con una trayectoria sólida en la industria, Solla se dedica a ofrecer soluciones nutricionales innovadoras que promueven la salud y el bienestar animal, apoyando a productores y cuidadores en todo el país.
 
@@ -21,47 +21,47 @@ Por ello se propone la idea de crear una aplicación que permita la geolocalizac
 
 ## Alcance
 
-### Manejo de usuarios:
+### Manejo de Usuarios:
 - Registro y autenticación de usuarios.
 - Inicio de sesión para perfiles de Administrador, Usuario y Anónimo.
 - Modificación de los datos de usuario y contraseña.
 
-### Gestión de granjas:
+### Gestión de Granjas:
 - Registro de granjas.
 - Visualización de granjas registradas.
 - Visualización en el mapa de las granjas registradas.
 - Edición y eliminación de granjas registradas.
 
-### Gestión de proveedores:
+### Gestión de Proveedores:
 - Registro de proveedores.
 - Visualización de proveedores registrados, además de proveedores previamente suministrados por los administradores.
 - Visualización de proveedores en el mapa.
 - Edición y eliminación de proveedores propios del usuario.
 
-### Manejo de agenda de proveedores:
+### Manejo de Agenda de Proveedores:
 - Asignación de proveedores a granjas registradas.
 - Visualización de proveedores agregados a la agenda de las granjas.
 - Posibilidad de eliminar proveedores agendados a las granjas.
 
-### Geolocalización de ubicaciones:
+### Geolocalización de Ubicaciones:
 - Visualización interactiva de todas las ubicaciones ingresadas en la aplicación, incluyendo tanto proveedores como granjas.
 
-### Conexión con base de datos:
+### Conexión con Base de Datos:
 - Todos los datos manejados por la aplicación serán administrados por la base de datos PostgreSQL.
 
-### Adaptabilidad entre varios dispositivos:
+### Adaptabilidad Entre Varios Dispositivos:
 - La aplicación será adaptable para diferentes tipos de dispositivos, como computadores, teléfonos móviles, tablets, entre otros.
 
-### Exclusiones del alcance:
+### Exclusiones del Alcance:
 - **Manejo de estadísticas:** El análisis y la visualización de estadísticas detalladas no se tendrán en cuenta en la aplicación.
 - **Tienda virtual:** La aplicación no contará con tienda virtual como e-commerce donde se puedan comprar productos.
   - No habrá sistemas de pagos.
 - **Notificaciones:** No se tendrá un sistema elaborado de notificaciones dentro de la aplicación.
 
-## Objetivo general
+## Objetivo General
 Desarrollar una aplicación web que facilite la gestión de granjas, proveedores y agendas agrícolas de SOLLA.
 
-## Objetivos específicos
+## Objetivos Específicos
 - Realizar un análisis exhaustivo de las necesidades en este campo de la empresa, identificando los principales desafíos en la gestión de granjas, proveedores y agendas para definir los requisitos funcionales que tendrá la aplicación.
 - Desarrollar un modelo de base de datos perfectamente estructurado que permita almacenar y conectar correctamente toda la información relacionada con las granjas, los proveedores y las agendas.
 - Diseñar una interfaz de usuario simple y fácil de usar, accesible desde diferentes dispositivos, para asegurar que los usuarios puedan utilizar la aplicación de manera eficiente sin necesidad de formación técnica extensa.
@@ -119,15 +119,15 @@ Lista de requisitos no funcionales organizados por módulos y actores involucrad
 | 12.1   | Disponibilidad           | El sistema debe garantizar una disponibilidad del 99.5% en horario operativo.   | Administrador                        |
 | 13.1   | Restricciones            | El sistema no incluirá análisis ni visualización detallada de estadísticas.    | Administrador                        |
 
-## Marco teórico
+## Marco Teórico
 
-### Tema de investigación
+### Tema de Investigación
 
 Dificultad que tienen los finqueros en la búsqueda y obtención de proveedores para el abastecimiento de los insumos para la producción y mantenimiento de las granjas.
 
 La agricultura campesina en esta comunidad está inmersa en un proceso de composición productiva, con la gestión y ampliación de proveedores se mejoraría la productividad de las granjas tanto en productos agrícolas, como en granjas reproductoras de animales.
 
-### Conceptos clave y definiciones
+### Conceptos Clave y Definiciones
 
 **Python:** Es un lenguaje de programación de alto nivel conocido por su sintaxis clara y legible. Es ampliamente utilizado en diversos campos, como desarrollo web, análisis de datos, inteligencia artificial, aprendizaje automático y más. Python fomenta una programación rápida y eficiente con una amplia gama de bibliotecas y frameworks disponibles para diferentes propósitos. Algunas de las bibliotecas más populares de Python incluyen NumPy, pandas, TensorFlow, scikit-learn, Django y Flask. Además, Python es conocido por su comunidad activa y amigable, que proporciona abundante documentación y soporte. Es una excelente opción tanto para principiantes como para desarrolladores experimentados debido a su versatilidad y facilidad de uso.
 
@@ -141,9 +141,9 @@ La agricultura campesina en esta comunidad está inmersa en un proceso de compos
 
 **Gestión de granjas agrícolas:** Incluye la optimización de la productividad y la rentabilidad, la sostenibilidad, la gestión eficiente de los recursos naturales y humanos, y la adaptación a los cambios en el mercado. Ahorro de tiempo en la obtención de los insumos mediante proveedores.
 
-## Proyectos similares
+## Proyectos Similares
 
-| **NOMBRE**       | **APLICACIÓN EN EL CAMPO**         | **HERRAMIENTA DE DESARROLLO**                                                                 | **FUNCIONALIDADES**                                                                                       | **LOGO**                                                                                                   |
+| **Nombre**       | **Aplicación en el Campo**         | **Herramienta de Desarrollo**                                                                 | **Funcionalidades**                                                                                       | **Logo**                                                                                                   |
 |------------------|------------------------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | Proveeagro       | Gestión de proveedores              | - Python<br>- Django<br>- HTML y CSS<br>- DB PostgreSQL                                        | Permite el registro de granjas y gestiona los proveedores que mejor se acomoden a las necesidades de sus insumos. | ![Proveeagro](https://github.com/user-attachments/assets/a49373ad-73f0-41d5-9a9b-040f4ff85bd7)       |
 | Cropio           | Aplicación de gestión agrícola      | - Python<br>- Django<br>- JavaScript<br>- HTML y CSS<br>- DB PostgreSQL                       | Proporciona a los agricultores herramientas para monitorear el crecimiento de cultivos, gestionar el riego y programar labores agrícolas. | ![Cropio](https://github.com/user-attachments/assets/a210f993-7c93-4b12-8d6b-7b4e53eca961)          |
