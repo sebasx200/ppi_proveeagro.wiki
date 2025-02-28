@@ -137,77 +137,11 @@ La agricultura campesina en esta comunidad está inmersa en un proceso de compos
 
 **Gestión de granjas agrícolas:** Incluye la optimización de la productividad y la rentabilidad, la sostenibilidad, la gestión eficiente de los recursos naturales y humanos, y la adaptación a los cambios en el mercado. Ahorro de tiempo en la obtención de los insumos mediante proveedores.
 
+## Proyectos similares
 
-**Proyectos similares**
-
-<table>
-<colgroup>
-<col style="width: 15%" />
-<col style="width: 17%" />
-<col style="width: 20%" />
-<col style="width: 23%" />
-<col style="width: 22%" />
-</colgroup>
-<tbody>
-<tr>
-<td style="text-align: center;">NOMBRE</td>
-<td style="text-align: center;">APLICACIÓN EN EL CAMPO</td>
-<td style="text-align: center;">HERRAMIENTA DE DESARROLLO</td>
-<td style="text-align: center;">FUNCIONALIDADES</td>
-<td style="text-align: center;">LOGO</td>
-</tr>
-<tr>
-<td style="text-align: center;">Proveeagro</td>
-<td style="text-align: center;">Gestión de proveedores</td>
-<td style="text-align: center;"><p>Python</p>
-<p>Django</p>
-<p>HTML y CSS</p>
-<p>DB postgreSQL</p></td>
-<td style="text-align: center;">Permite el registro de granjas y
-gestiona los proveedores que mejor se acomoden a las necesidades de sus
-insumos.</td>
-<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/a49373ad-73f0-41d5-9a9b-040f4ff85bd7"
-style="width:1.19093in;height:1.13884in" /></td>
-</tr>
-<tr>
-<td style="text-align: center;">Cropio</td>
-<td style="text-align: center;">Aplicación de gestión agrícola</td>
-<td style="text-align: center;"><p>Python</p>
-<p>Django</p>
-<p>Java Scripts</p>
-<p>HTML y CSS</p>
-<p>DB postgreSQL</p></td>
-<td style="text-align: center;">Proporciona a los agricultores
-herramientas para monitorear el crecimiento de cultivos, gestionar el
-riego y programar labores agrícolas.</td>
-<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/a210f993-7c93-4b12-8d6b-7b4e53eca961"
-style="width:0.90675in;height:0.90675in" /></td>
-</tr>
-<tr>
-<td style="text-align: center;">Agrivi</td>
-<td style="text-align: center;">Aplicación de gestión agrícola</td>
-<td style="text-align: center;"><p>Python</p>
-<p>Django</p>
-<p>JavaScript</p>
-<p>HTML y CSS</p></td>
-<td style="text-align: center;">Ayuda a los agricultores a planificar,
-supervisar y analizar todas las actividades agrícolas, desde la siembra
-hasta la cosecha.</td>
-<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/d7723cfa-e369-431e-a121-29509b316f32"
-style="width:0.91387in;height:0.31669in" /></td>
-</tr>
-<tr>
-<td style="text-align: center;"><p>Agroptima</p>
-<p>(Aplicación móvil)</p></td>
-<td style="text-align: center;">Gestión agrícola</td>
-<td style="text-align: center;"><p>JavaScript</p>
-<p>HTML y CSS</p>
-<p>Django y Python</p></td>
-<td style="text-align: center;">Los agricultores pueden gestionar sus
-granjas, cultivos, inventarios y gastos, con el objetivo de mejorar la
-eficiencia y rentabilidad.</td>
-<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/73fb89ff-97a5-4f89-98e2-c44a951c6bb6"
-style="width:0.86505in;height:0.86505in" /></td>
-</tr>
-</tbody>
-</table>
+| **NOMBRE**       | **APLICACIÓN EN EL CAMPO**         | **HERRAMIENTA DE DESARROLLO**                                                                 | **FUNCIONALIDADES**                                                                                       | **LOGO**                                                                                                   |
+|------------------|------------------------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| Proveeagro       | Gestión de proveedores              | - Python<br>- Django<br>- HTML y CSS<br>- DB PostgreSQL                                        | Permite el registro de granjas y gestiona los proveedores que mejor se acomoden a las necesidades de sus insumos. | ![Proveeagro](https://github.com/user-attachments/assets/a49373ad-73f0-41d5-9a9b-040f4ff85bd7)       |
+| Cropio           | Aplicación de gestión agrícola      | - Python<br>- Django<br>- JavaScript<br>- HTML y CSS<br>- DB PostgreSQL                       | Proporciona a los agricultores herramientas para monitorear el crecimiento de cultivos, gestionar el riego y programar labores agrícolas. | ![Cropio](https://github.com/user-attachments/assets/a210f993-7c93-4b12-8d6b-7b4e53eca961)          |
+| Agrivi           | Aplicación de gestión agrícola      | - Python<br>- Django<br>- JavaScript<br>- HTML y CSS                                         | Ayuda a los agricultores a planificar, supervisar y analizar todas las actividades agrícolas, desde la siembra hasta la cosecha. | ![Agrivi](https://github.com/user-attachments/assets/d7723cfa-e369-431e-a121-29509b316f32)          |
+| Agroptima        | Gestión agrícola (Aplicación móvil) | - JavaScript<br>- HTML y CSS<br>- Django y Python                                            | Los agricultores pueden gestionar sus granjas, cultivos, inventarios y gastos, con el objetivo de mejorar la eficiencia y rentabilidad. | ![Agroptima](https://github.com/user-attachments/assets/73fb89ff-97a5-4f89-98e2-c44a951c6bb6)      |
