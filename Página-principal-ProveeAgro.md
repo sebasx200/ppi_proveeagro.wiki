@@ -27,4 +27,4 @@ Para comenzar a utilizar ProveeAgro, haz clic en el siguiente enlace: [**Acceder
 
 ## Documentación del Proyecto
 
-Para más detalles sobre las especificaciones y funcionalidades de la aplicación, visita la [Documentación de ProveeAgro](https://github.com/sebasx200/ppi_proveeagro/wiki/ProveeAgro:-especificaciones-generales-de-la-aplicaci%C3%B3n).
+Para más detalles sobre las especificaciones y funcionalidades de la aplicación, visita la [**Documentación de ProveeAgro**](https://github.com/sebasx200/ppi_proveeagro/wiki/ProveeAgro:-especificaciones-generales-de-la-aplicaci%C3%B3n).
