@@ -23,9 +23,7 @@ Los finqueros enfrentan dificultades en la búsqueda y obtención de proveedores
 
 ## Accede a la Aplicación
 
-Para comenzar a utilizar ProveeAgro, haz clic en el siguiente enlace:
-
-[**Acceder a ProveeAgro**](https://proveeagro.online/login) <!-- Reemplaza # con la URL de la aplicación -->
+Para comenzar a utilizar ProveeAgro, haz clic en el siguiente enlace: [**Acceder a ProveeAgro**](https://proveeagro.online/login)
 
 ## Documentación del Proyecto
 
