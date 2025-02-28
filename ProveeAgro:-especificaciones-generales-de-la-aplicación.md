@@ -115,66 +115,28 @@ Lista de requisitos no funcionales organizados por módulos y actores involucrad
 | 12.1   | Disponibilidad           | El sistema debe garantizar una disponibilidad del 99.5% en horario operativo.   | Administrador                        |
 | 13.1   | Restricciones            | El sistema no incluirá análisis ni visualización detallada de estadísticas.    | Administrador                        |
 
-**Marco teórico**
+## Marco teórico
 
-**Tema de investigación:**
+### Tema de investigación
 
-Dificultad que tienen los finqueros en la búsqueda y obtención de
-proveedores para el abastecimiento de los insumos para la producción y
-mantenimiento de las granjas.
+Dificultad que tienen los finqueros en la búsqueda y obtención de proveedores para el abastecimiento de los insumos para la producción y mantenimiento de las granjas.
 
-La agricultura campesina en esta comunidad está inmersa en un proceso de
-composición productiva, con la gestión y ampliación de proveedores se
-mejoraría la productividad de las granjas tanto en productos agrícolas,
-como en granjas reproductoras de animales.
+La agricultura campesina en esta comunidad está inmersa en un proceso de composición productiva, con la gestión y ampliación de proveedores se mejoraría la productividad de las granjas tanto en productos agrícolas, como en granjas reproductoras de animales.
 
-**Conceptos clave y definiciones**
+### Conceptos clave y definiciones
 
-**Python:** Es un lenguaje de programación de alto nivel conocido por su
-sintaxis clara y legible. Es ampliamente utilizado en diversos campos,
-como desarrollo web, análisis de datos, inteligencia artificial,
-aprendizaje automático y más. Python fomenta una programación rápida y
-eficiente con una amplia gama de bibliotecas y frameworks disponibles
-para diferentes propósitos. Algunas de las bibliotecas más populares de
-Python incluyen NumPy, pandas, TensorFlow, scikit-learn, Django y Flask.
-Además, Python es conocido por su comunidad activa y amigable, que
-proporciona abundante documentación y soporte. Es una excelente opción
-tanto para principiantes como para desarrolladores experimentados debido
-a su versatilidad y facilidad de uso.
+**Python:** Es un lenguaje de programación de alto nivel conocido por su sintaxis clara y legible. Es ampliamente utilizado en diversos campos, como desarrollo web, análisis de datos, inteligencia artificial, aprendizaje automático y más. Python fomenta una programación rápida y eficiente con una amplia gama de bibliotecas y frameworks disponibles para diferentes propósitos. Algunas de las bibliotecas más populares de Python incluyen NumPy, pandas, TensorFlow, scikit-learn, Django y Flask. Además, Python es conocido por su comunidad activa y amigable, que proporciona abundante documentación y soporte. Es una excelente opción tanto para principiantes como para desarrolladores experimentados debido a su versatilidad y facilidad de uso.
 
-**Django:** Es un framework de desarrollo web de alto nivel y de código
-abierto, escrito en Python, que fomenta el desarrollo rápido y el diseño
-limpio y pragmático. Se ha convertido en uno de los frameworks web más
-populares para el desarrollo rápido de aplicaciones web seguras y
-escalables.
+**Django:** Es un framework de desarrollo web de alto nivel y de código abierto, escrito en Python, que fomenta el desarrollo rápido y el diseño limpio y pragmático. Se ha convertido en uno de los frameworks web más populares para el desarrollo rápido de aplicaciones web seguras y escalables.
 
-**Aplicaciones web:** Son programas informáticos que se ejecutan en un
-navegador web y no requieren descargas ni instalaciones adicionales en
-el dispositivo del usuario. Estas aplicaciones se pueden acceder desde
-cualquier dispositivo con conexión a internet y un navegador web
-compatible.
+**Aplicaciones web:** Son programas informáticos que se ejecutan en un navegador web y no requieren descargas ni instalaciones adicionales en el dispositivo del usuario. Estas aplicaciones se pueden acceder desde cualquier dispositivo con conexión a internet y un navegador web compatible.
 
-**Gestión de proveedores:** Se refiere al proceso de administrar las
-relaciones y actividades relacionadas con los proveedores de una
-empresa. Incluye actividades como la selección y evaluación de
-proveedores, la negociación de contratos, la gestión de entregas y
-pagos, así como la supervisión del desempeño del proveedor. Una gestión
-efectiva de proveedores puede ayudar a una empresa a optimizar sus
-costos, mejorar la calidad de los productos y servicios, reducir riesgos
-y fortalecer relaciones comerciales.
+**Gestión de proveedores:** Se refiere al proceso de administrar las relaciones y actividades relacionadas con los proveedores de una empresa. Incluye actividades como la selección y evaluación de proveedores, la negociación de contratos, la gestión de entregas y pagos, así como la supervisión del desempeño del proveedor. Una gestión efectiva de proveedores puede ayudar a una empresa a optimizar sus costos, mejorar la calidad de los productos y servicios, reducir riesgos y fortalecer relaciones comerciales.
 
-**Industrias agropecuarias:** Son aquellas que se dedican a la
-producción, transformación y comercialización de productos agrícolas y
-ganaderos. Estas industrias abarcan una amplia gama de actividades,
-desde la agricultura y la ganadería hasta la agroindustria, que incluye
-la transformación de materias primas agrícolas en productos alimenticios
-y no alimenticios.
+**Industrias agropecuarias:** Son aquellas que se dedican a la producción, transformación y comercialización de productos agrícolas y ganaderos. Estas industrias abarcan una amplia gama de actividades, desde la agricultura y la ganadería hasta la agroindustria, que incluye la transformación de materias primas agrícolas en productos alimenticios y no alimenticios.
 
-**Gestión de granjas agrícolas:** Incluye la optimización de la
-productividad y la rentabilidad, la sostenibilidad, la gestión eficiente
-de los recursos naturales y humanos, y la adaptación a los cambios en el
-mercado. Ahorro de tiempo en la obtención de los insumos mediante
-proveedores.
+**Gestión de granjas agrícolas:** Incluye la optimización de la productividad y la rentabilidad, la sostenibilidad, la gestión eficiente de los recursos naturales y humanos, y la adaptación a los cambios en el mercado. Ahorro de tiempo en la obtención de los insumos mediante proveedores.
+
 
 **Proyectos similares**
 
