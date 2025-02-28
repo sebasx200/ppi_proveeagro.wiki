@@ -64,58 +64,56 @@ Desarrollar una aplicación web que facilite la gestión de granjas, proveedores
 - Realizar evaluaciones continuas de la aplicación a través de pruebas de usuario y análisis de rendimiento, para asegurar que cumpla con los requisitos establecidos y funcione de manera eficiente en diferentes entornos y dispositivos.
 - Establecer un plan de mantenimiento y soporte técnico que garantice la actualización constante de la aplicación, la corrección de errores, y la incorporación de nuevas funcionalidades según las necesidades emergentes de los usuarios.
 
-**Requisitos Funcionales y No Funcionales**
+## Requisitos Funcionales y No Funcionales
 
-**Actores del Sistema**
+### Actores del Sistema
 
-| **Actor** | **Descripción** |
-|----|----|
-| Administrador | Usuario con privilegios para gestionar granjas, proveedores y usuarios. |
-| Usuario Registrado | Usuario que puede registrar y administrar granjas y proveedores propios. |
-| Usuario Anónimo | Usuario con acceso limitado a la visualización de información pública. |
+| **Actor**            | **Descripción**                                                                 |
+|----------------------|---------------------------------------------------------------------------------|
+| Administrador        | Usuario con privilegios para gestionar granjas, proveedores y usuarios.        |
+| Usuario Registrado   | Usuario que puede registrar y administrar granjas y proveedores propios.       |
+| Usuario Anónimo      | Usuario con acceso limitado a la visualización de información pública.          |
 
-**Módulos del Sistema**
+### Módulos del Sistema
 
-| **Módulo** | **Descripción** |
-|----|----|
-| Manejo de Usuarios | Funcionalidades relacionadas con la autenticación y gestión de usuarios. |
-| Gestión de Granjas | Registro, visualización, edición y eliminación de granjas. |
-| Gestión de Proveedores | Registro, visualización, edición y eliminación de proveedores. |
-| Agenda de Proveedores | Asignación y gestión de proveedores en granjas. |
-| Geolocalización | Visualización de granjas y proveedores en mapas. |
-| Base de Datos | Gestión de almacenamiento de datos en PostgreSQL. |
-| Adaptabilidad | Compatibilidad con distintos dispositivos. |
+| **Módulo**               | **Descripción**                                                       |
+|--------------------------|-----------------------------------------------------------------------|
+| Manejo de Usuarios       | Funcionalidades relacionadas con la autenticación y gestión de usuarios. |
+| Gestión de Granjas       | Registro, visualización, edición y eliminación de granjas.           |
+| Gestión de Proveedores    | Registro, visualización, edición y eliminación de proveedores.       |
+| Agenda de Proveedores    | Asignación y gestión de proveedores en granjas.                     |
+| Geolocalización          | Visualización de granjas y proveedores en mapas.                    |
+| Base de Datos            | Gestión de almacenamiento de datos en PostgreSQL.                   |
+| Adaptabilidad            | Compatibilidad con distintos dispositivos.                            |
 
-**Requisitos Funcionales**
+### Requisitos Funcionales
 
-Lista de requisitos funcionales organizados por módulos y actores
-involucrados.
+Lista de requisitos funcionales organizados por módulos y actores involucrados.
 
-| **ID** | **Módulo** | **Descripción** | **Actores** |
-|----|----|----|----|
-| 1.1 | Manejo de Usuarios | El sistema debe permitir el registro de nuevos usuarios con datos como nombre, correo electrónico y contraseña. | Administrador, Usuario Registrado |
-| 1.2 | Manejo de Usuarios | El sistema debe permitir la autenticación de usuarios mediante credenciales de acceso. | Administrador, Usuario Registrado |
-| 2.1 | Gestión de Granjas | El sistema debe permitir el registro de nuevas granjas. | Administrador, Usuario Registrado |
-| 3.1 | Gestión de Proveedores | El sistema debe permitir el registro de nuevos proveedores. | Administrador, Usuario Registrado |
-| 4.1 | Agenda de Proveedores | El sistema debe permitir asignar proveedores a granjas registradas. | Administrador, Usuario Registrado |
-| 5.1 | Geolocalización | El sistema debe permitir la visualización interactiva de todas las ubicaciones ingresadas en la aplicación. | Administrador, Usuario Registrado, Usuario Anónimo |
-| 6.1 | Base de Datos | El sistema debe utilizar una base de datos PostgreSQL para el almacenamiento y administración de datos. | Administrador |
-| 7.1 | Adaptabilidad | El sistema debe ser adaptable para distintos dispositivos, incluyendo computadoras, teléfonos móviles y tablets. | Administrador, Usuario Registrado, Usuario Anónimo |
+| **ID** | **Módulo**               | **Descripción**                                                                 | **Actores**                          |
+|--------|--------------------------|---------------------------------------------------------------------------------|--------------------------------------|
+| 1.1    | Manejo de Usuarios       | El sistema debe permitir el registro de nuevos usuarios con datos como nombre, correo electrónico y contraseña. | Administrador, Usuario Registrado    |
+| 1.2    | Manejo de Usuarios       | El sistema debe permitir la autenticación de usuarios mediante credenciales de acceso. | Administrador, Usuario Registrado    |
+| 2.1    | Gestión de Granjas       | El sistema debe permitir el registro de nuevas granjas.                        | Administrador, Usuario Registrado    |
+| 3.1    | Gestión de Proveedores    | El sistema debe permitir el registro de nuevos proveedores.                    | Administrador, Usuario Registrado    |
+| 4.1    | Agenda de Proveedores    | El sistema debe permitir asignar proveedores a granjas registradas.           | Administrador, Usuario Registrado    |
+| 5.1    | Geolocalización          | El sistema debe permitir la visualización interactiva de todas las ubicaciones ingresadas en la aplicación. | Administrador, Usuario Registrado, Usuario Anónimo |
+| 6.1    | Base de Datos            | El sistema debe utilizar una base de datos PostgreSQL para el almacenamiento y administración de datos. | Administrador                        |
+| 7.1    | Adaptabilidad            | El sistema debe ser adaptable para distintos dispositivos, incluyendo computadoras, teléfonos móviles y tablets. | Administrador, Usuario Registrado, Usuario Anónimo |
 
-**Requisitos No Funcionales**
+### Requisitos No Funcionales
 
-Lista de requisitos no funcionales organizados por módulos y actores
-involucrados.
+Lista de requisitos no funcionales organizados por módulos y actores involucrados.
 
-| **ID** | **Módulo** | **Descripción** | **Actores** |
-|----|----|----|----|
-| 8.1 | Rendimiento | El sistema debe ser capaz de manejar al menos 100 usuarios concurrentes sin degradación del rendimiento. | Administrador |
-| 8.2 | Rendimiento | El tiempo de respuesta para la carga de datos en la aplicación no debe superar los 3 segundos en condiciones normales de uso. | Administrador, Usuario Registrado |
-| 9.1 | Seguridad | El sistema debe implementar autenticación segura utilizando encriptación para las credenciales de usuario. | Administrador, Usuario Registrado |
-| 10.1 | Usabilidad | La interfaz debe ser intuitiva y fácil de navegar para usuarios sin conocimientos técnicos avanzados. | Administrador, Usuario Registrado, Usuario Anónimo |
-| 11.1 | Mantenimiento y Escalabilidad | El sistema debe ser modular y flexible para facilitar futuras mejoras y actualizaciones. | Administrador |
-| 12.1 | Disponibilidad | El sistema debe garantizar una disponibilidad del 99.5% en horario operativo. | Administrador |
-| 13.1 | Restricciones | El sistema no incluirá análisis ni visualización detallada de estadísticas. | Administrador |
+| **ID** | **Módulo**               | **Descripción**                                                                 | **Actores**                          |
+|--------|--------------------------|---------------------------------------------------------------------------------|--------------------------------------|
+| 8.1    | Rendimiento              | El sistema debe ser capaz de manejar al menos 100 usuarios concurrentes sin degradación del rendimiento. | Administrador                        |
+| 8.2    | Rendimiento              | El tiempo de respuesta para la carga de datos en la aplicación no debe superar los 3 segundos en condiciones normales de uso. | Administrador, Usuario Registrado    |
+| 9.1    | Seguridad                | El sistema debe implementar autenticación segura utilizando encriptación para las credenciales de usuario. | Administrador, Usuario Registrado    |
+| 10.1   | Usabilidad               | La interfaz debe ser intuitiva y fácil de navegar para usuarios sin conocimientos técnicos avanzados. | Administrador, Usuario Registrado, Usuario Anónimo |
+| 11.1   | Mantenimiento y Escalabilidad | El sistema debe ser modular y flexible para facilitar futuras mejoras y actualizaciones. | Administrador                        |
+| 12.1   | Disponibilidad           | El sistema debe garantizar una disponibilidad del 99.5% en horario operativo.   | Administrador                        |
+| 13.1   | Restricciones            | El sistema no incluirá análisis ni visualización detallada de estadísticas.    | Administrador                        |
 
 **Marco teórico**
 
