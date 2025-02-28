@@ -329,7 +329,7 @@ style="width:0.91387in;height:0.31669in" /></td>
 <td style="text-align: center;">Los agricultores pueden gestionar sus
 granjas, cultivos, inventarios y gastos, con el objetivo de mejorar la
 eficiencia y rentabilidad.</td>
-<td style="text-align: center;"><img src="![New Project](https://github.com/user-attachments/assets/73fb89ff-97a5-4f89-98e2-c44a951c6bb6)"
+<td style="text-align: center;"><img src="https://github.com/user-attachments/assets/73fb89ff-97a5-4f89-98e2-c44a951c6bb6"
 style="width:0.86505in;height:0.86505in" /></td>
 </tr>
 </tbody>
