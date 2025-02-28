@@ -7,134 +7,62 @@
 
 ## Identificación del problema interés o necesidad (PIN)
 
-La empresa colombiana Solla se especializa en la producción y desarrollo
-de alimentos balanceados de alta calidad para animales. Con una
-trayectoria sólida en la industria, Solla se dedica a ofrecer soluciones
-nutricionales innovadoras que promueven la salud y el bienestar animal,
-apoyando a productores y cuidadores en todo el país.
+La empresa colombiana Solla se especializa en la producción y desarrollo de alimentos balanceados de alta calidad para animales. Con una trayectoria sólida en la industria, Solla se dedica a ofrecer soluciones nutricionales innovadoras que promueven la salud y el bienestar animal, apoyando a productores y cuidadores en todo el país.
 
-Solla posee una presencia significativa en el sector agrícola del
-suroeste antioqueño, donde se ubican numerosas granjas que forman una
-parte crucial de su operación. Estas granjas albergan diversos criaderos
-de animales, lo que permite a la empresa mantener un control directo
-sobre la calidad y el bienestar en cada etapa de la producción.
+Solla posee una presencia significativa en el sector agrícola del suroeste antioqueño, donde se ubican numerosas granjas que forman una parte crucial de su operación. Estas granjas albergan diversos criaderos de animales, lo que permite a la empresa mantener un control directo sobre la calidad y el bienestar en cada etapa de la producción.
 
-En la actualidad, los supervisores y reguladores de cada granja deben
-desplazarse físicamente a cada ubicación para recopilar datos e
-información relevante, necesaria para tomar decisiones sobre las
-operaciones, evaluar proveedores existentes, y explorar nuevas
-alternativas según el tipo de granja.
+En la actualidad, los supervisores y reguladores de cada granja deben desplazarse físicamente a cada ubicación para recopilar datos e información relevante, necesaria para tomar decisiones sobre las operaciones, evaluar proveedores existentes, y explorar nuevas alternativas según el tipo de granja.
 
-Por ello se propone la idea de crear una aplicación que permita la
-geolocalización y el almacenamiento eficiente de información para sus
-diversos puntos de operación. Esta herramienta facilitaría a los
-supervisores y reguladores obtener datos críticos, como la ubicación de
-proveedores cercanos y los detalles de los proveedores ya agendados para
-la distribución, sin necesidad de desplazarse físicamente a cada granja.
+Por ello se propone la idea de crear una aplicación que permita la geolocalización y el almacenamiento eficiente de información para sus diversos puntos de operación. Esta herramienta facilitaría a los supervisores y reguladores obtener datos críticos, como la ubicación de proveedores cercanos y los detalles de los proveedores ya agendados para la distribución, sin necesidad de desplazarse físicamente a cada granja.
 
-**Alcance**
+## Alcance
 
-Manejo de usuarios:
-
+### Manejo de usuarios:
 - Registro y autenticación de usuarios.
-
 - Inicio de sesión para perfiles de Administrador, Usuario y Anónimo.
-
 - Modificación de los datos de usuario y contraseña.
 
-Gestión de granjas:
-
+### Gestión de granjas:
 - Registro de granjas.
-
 - Visualización de granjas registradas.
-
 - Visualización en el mapa de las granjas registradas.
-
 - Edición y eliminación de granjas registradas.
 
-Gestión de proveedores:
-
+### Gestión de proveedores:
 - Registro de proveedores.
-
-- Visualización de proveedores registrados, además de proveedores
-  previamente suministrados por los administradores.
-
+- Visualización de proveedores registrados, además de proveedores previamente suministrados por los administradores.
 - Visualización de proveedores en el mapa.
-
 - Edición y eliminación de proveedores propios del usuario.
 
-Manejo de agenda de proveedores:
-
-- Asignación de proveedores a granjas registradas
-
+### Manejo de agenda de proveedores:
+- Asignación de proveedores a granjas registradas.
 - Visualización de proveedores agregados a la agenda de las granjas.
-
 - Posibilidad de eliminar proveedores agendados a las granjas.
 
-Geolocalización de ubicaciones:
+### Geolocalización de ubicaciones:
+- Visualización interactiva de todas las ubicaciones ingresadas en la aplicación, incluyendo tanto proveedores como granjas.
 
-- Visualización interactiva de todas las ubicaciones ingresadas en la
-  aplicación, incluyendo tanto proveedores como granjas.
+### Conexión con base de datos:
+- Todos los datos manejados por la aplicación serán administrados por la base de datos PostgreSQL.
 
-Conexión con base de datos:
+### Adaptabilidad entre varios dispositivos:
+- La aplicación será adaptable para diferentes tipos de dispositivos, como computadores, teléfonos móviles, tablets, entre otros.
 
-- Todos los datos manejados por la aplicación serán administrados por la
-  base de datos PostgreSQL.
+### Exclusiones del alcance:
+- **Manejo de estadísticas:** El análisis y la visualización de estadísticas detalladas no se tendrán en cuenta en la aplicación.
+- **Tienda virtual:** La aplicación no contará con tienda virtual como e-commerce donde se puedan comprar productos.
+  - No habrá sistemas de pagos.
+- **Notificaciones:** No se tendrá un sistema elaborado de notificaciones dentro de la aplicación.
 
-- Adaptabilidad entre varios dispositivos:
+## Objetivo general
+Desarrollar una aplicación web que facilite la gestión de granjas, proveedores y agendas agrícolas de SOLLA.
 
-- La aplicación será adaptable para diferentes tipos de dispositivos,
-  como computadores, teléfonos móviles, tablets, entre otros.
-
-Las exclusiones del alcance serán las siguientes:
-
-Manejo de estadísticas:
-
-- El análisis y la visualización de estadísticas detalladas no se
-  tendrán en cuenta en la aplicación.
-
-Tienda virtual:
-
-- La aplicación no contará con tienda virtual como e-commerce donde se
-  puedan comprar productos.
-
-- No habrá sistemas de pagos.
-
-- Notificaciones:
-
-- No se tendrá un sistema elaborado de notificaciones dentro de la
-  aplicación.
-
-**Objetivo general**
-
-Desarrollar una aplicación web que facilite la gestión de granjas,
-proveedores y agendas agrícolas de SOLLA.
-
-**Objetivos específicos**
-
-- Realizar un análisis exhaustivo de las necesidades en este campo de la
-  empresa, identificando los principales desafíos en la gestión de
-  granjas, proveedores y agendas para definir los requisitos funcionales
-  que tendrá la aplicación.
-
-- Desarrollar un modelo de base de datos perfectamente estructurado que
-  permita almacenar y conectar correctamente toda la información
-  relacionada con las granjas, los proveedores y las agendas.
-
-- Diseñar una interfaz de usuario simple y fácil de usar, accesible
-  desde diferentes dispositivos, para asegurar que los usuarios puedan
-  utilizar la aplicación de manera eficiente sin necesidad de formación
-  técnica extensa.
-
-- Realizar evaluaciones continuas de la aplicación a través de pruebas
-  de usuario y análisis de rendimiento, para asegurar que cumpla con los
-  requisitos establecidos y funcione de manera eficiente en diferentes
-  entornos y dispositivos.
-
-- Establecer un plan de mantenimiento y soporte técnico que garantice la
-  actualización constante de la aplicación, la corrección de errores, y
-  la incorporación de nuevas funcionalidades según las necesidades
-  emergentes de los usuarios.
+## Objetivos específicos
+- Realizar un análisis exhaustivo de las necesidades en este campo de la empresa, identificando los principales desafíos en la gestión de granjas, proveedores y agendas para definir los requisitos funcionales que tendrá la aplicación.
+- Desarrollar un modelo de base de datos perfectamente estructurado que permita almacenar y conectar correctamente toda la información relacionada con las granjas, los proveedores y las agendas.
+- Diseñar una interfaz de usuario simple y fácil de usar, accesible desde diferentes dispositivos, para asegurar que los usuarios puedan utilizar la aplicación de manera eficiente sin necesidad de formación técnica extensa.
+- Realizar evaluaciones continuas de la aplicación a través de pruebas de usuario y análisis de rendimiento, para asegurar que cumpla con los requisitos establecidos y funcione de manera eficiente en diferentes entornos y dispositivos.
+- Establecer un plan de mantenimiento y soporte técnico que garantice la actualización constante de la aplicación, la corrección de errores, y la incorporación de nuevas funcionalidades según las necesidades emergentes de los usuarios.
 
 **Requisitos Funcionales y No Funcionales**
 
